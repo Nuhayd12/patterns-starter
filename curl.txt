@@ -1,0 +1,18 @@
+To run the program:
+
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-24"; $env:PATH = "$env:JAVA_HOME\bin;$env:PATH"; ./mvnw spring-boot:run
+
+If you want too test using curl commands, these are the commands to run:
+
+1. curl http://localhost:8080/disease/stats/India                                                     
+    
+    This will give u 401 Unauthorized access
+
+3. curl -H "Authorization: Bearer upgrad" http://localhost:8080/v1/disease/disease-sh-io/count
+
+    This is Authorization header which will give the disease count
+
+
+2. curl -H "Username: India" -H "Password: India" http://localhost:8080/v1/disease/disease-sh-io/count
+
+    This is the basic Authentication using username and password which will give the disease count
